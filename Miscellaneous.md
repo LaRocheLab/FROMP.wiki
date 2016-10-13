@@ -1,2 +1,2 @@
-Miscellaneous scripts  
-Blast primers/probes against Metagenome sequences
+# Miscellaneous scripts  
+## Blast primers/probes against Metagenome sequences
